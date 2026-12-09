@@ -42,5 +42,6 @@ int main() {
         double percentage = calculatePercentage(marks);
     cout << "Percentage: " << percentage << "%\n";
     cout << "Grade: " << getGrade(percentage) << "\n";
+        cout << "Result: " << (getGrade(percentage) == 'F' ? "FAIL" : "PASS") << "\n";
     return 0;
 }
