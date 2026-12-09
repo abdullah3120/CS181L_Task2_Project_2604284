@@ -15,3 +15,5 @@ marks_calculator
 - Shows total and percentage
 
 Author: Muhammad Abdullah | Roll No: 2604284
+## Remote Update
+This line was added directly on GitHub.
