@@ -13,7 +13,13 @@ double calculateTotal(const vector<double>& marks) {
 double calculatePercentage(const vector<double>& marks, double maxPerSubject = 100) {
     return calculateTotal(marks) / (marks.size() * maxPerSubject) * 100;
 }
-
+char getGrade(double percentage) {
+    if (percentage >= 85) return 'A';
+    if (percentage >= 70) return 'B';
+    if (percentage >= 60) return 'C';
+    if (percentage >= 50) return 'D';
+    return 'F';
+}
 int main() {
     string name;
     int count;
@@ -33,6 +39,8 @@ int main() {
 
     cout << "\nStudent: " << name << "\n";
     cout << "Total: " << calculateTotal(marks) << " / " << count * 100 << "\n";
-    cout << "Percentage: " << calculatePercentage(marks) << "%\n";
+        double percentage = calculatePercentage(marks);
+    cout << "Percentage: " << percentage << "%\n";
+    cout << "Grade: " << getGrade(percentage) << "\n";
     return 0;
 }
